@@ -57,48 +57,48 @@ The global Identity Governance and Administration (IGA) and User Lifecycle Manag
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Open IAM for modern apps—user federation, admin APIs, and evolving **Workflows** for event-driven onboarding, inactivity handling, and lifecycle automation (Apache-2.0).
 
-- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Open identity provider—SSO, MFA, flows, and user management often paired with midPoint or HR sync for full JML.
 
-- **[Ory Hydra](https://github.com/ory/hydra)** [![GitHub Stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
+- **[Ory Hydra](https://github.com/ory/hydra)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/hydra?style=social&color=white)](https://github.com/ory/hydra/stargazers)  
   Open-source OAuth 2.0 and OpenID Connect server—scalable token and client lifecycle management for cloud-native stacks.
 
-- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
+- **[ZITADEL](https://github.com/zitadel/zitadel)** [![GitHub_Stars](https://img.shields.io/github/stars/zitadel/zitadel?style=social&color=white)](https://github.com/zitadel/zitadel/stargazers)  
   Open identity and access management—multi-tenancy, automation APIs, and project-oriented access suitable for product and org lifecycle.
 
-- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
+- **[SuperTokens](https://github.com/supertokens/supertokens-core)** [![GitHub_Stars](https://img.shields.io/github/stars/supertokens/supertokens-core?style=social&color=white)](https://github.com/supertokens/supertokens-core/stargazers)  
   Open-source authentication and user management—session lifecycle, role-based access, and extensible user metadata hooks.
 
-- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
+- **[Casdoor](https://github.com/casdoor/casdoor)** [![GitHub_Stars](https://img.shields.io/github/stars/casdoor/casdoor?style=social&color=white)](https://github.com/casdoor/casdoor/stargazers)  
   Open UI-first identity platform—SSO, user management, and organization models useful as a lifecycle hub.
 
-- **[Logto](https://github.com/logto-io/logto)** [![GitHub Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
+- **[Logto](https://github.com/logto-io/logto)** [![GitHub_Stars](https://img.shields.io/github/stars/logto-io/logto?style=social&color=white)](https://github.com/logto-io/logto/stargazers)  
   Open-source Auth0 alternative—multi-tenancy, RBAC, webhooks, and APIs for automating user onboarding and offboarding.
 
-- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
+- **[Ory Kratos](https://github.com/ory/kratos)** [![GitHub_Stars](https://img.shields.io/github/stars/ory/kratos?style=social&color=white)](https://github.com/ory/kratos/stargazers)  
   Cloud-native user management and identity server—registration, profile updates, and account lifecycle webhooks.
 
-- **[Dex](https://github.com/dexidp/dex)** [![GitHub Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
+- **[Dex](https://github.com/dexidp/dex)** [![GitHub_Stars](https://img.shields.io/github/stars/dexidp/dex?style=social&color=white)](https://github.com/dexidp/dex/stargazers)  
   OpenID Connect identity hub—federates authentication across LDAP, SAML, and OAuth2 backends for unified access.
 
-- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+- **[Kanidm](https://github.com/kanidm/kanidm)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
   Modern identity management platform written in Rust—centralized accounts, groups, SSH/POSIX, and OAuth2/OIDC.
 
-- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
+- **[FreeIPA](https://github.com/freeipa/freeipa)** [![GitHub_Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
   Open Linux identity management—centralized users, groups, sudo, and policies for on-prem and hybrid fleets.
 
-- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
+- **[midPoint (Evolveum)](https://github.com/Evolveum/midpoint)** [![GitHub_Stars](https://img.shields.io/github/stars/Evolveum/midpoint?style=social&color=white)](https://github.com/Evolveum/midpoint/stargazers)  
   Leading open-source Identity Governance and Administration (IGA) platform—provisioning, deprovisioning, roles, org structures, access certification, SoD policies, and simulations (Apache-2.0 / EUPL).
 
-- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
+- **[Apache Syncope](https://github.com/apache/syncope)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/syncope?style=social&color=white)](https://github.com/apache/syncope/stargazers)  
   Open identity management and provisioning—synchronization, workflows (BPMN), policies, and SCIM 2.0 support (Apache-2.0).
 
-- **[JIM (TetronIO)](https://github.com/TetronIO/JIM)** [![GitHub Stars](https://img.shields.io/github/stars/TetronIO/JIM?style=social&color=white)](https://github.com/TetronIO/JIM/stargazers)  
+- **[JIM (TetronIO)](https://github.com/TetronIO/JIM)** [![GitHub_Stars](https://img.shields.io/github/stars/TetronIO/JIM?style=social&color=white)](https://github.com/TetronIO/JIM/stargazers)  
   Modern identity lifecycle / metaverse-style sync—container-native, air-gapped capable, JML-oriented connectors (LDAP, SCIM, SQL, files).
 
 ### 🧩 Composable Open-Source Architecture Patterns
